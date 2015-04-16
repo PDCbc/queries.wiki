@@ -1,1 +1,1 @@
-Welcome to the queries wiki!
+Welcome to the queries wiki! We're glad you made it!
